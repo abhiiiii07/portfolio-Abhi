@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek |  Ultra- max Portfolio </title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+      overflow-x:hidden;
+      background:#050816;
+      color:white;
+    }
+
+    /* CANVAS BACKGROUND */
+    canvas{
+      position:fixed;
+      top:0;
+      left:0;
+      z-index:-1;
+    }
+
+    header{
+      display:flex;
+      justify-content:space-between;
+      padding:18px 60px;
+      position:fixed;
+      width:100%;
+      top:0;
+      backdrop-filter: blur(10px);
+      background:rgba(0,0,0,0.3);
+      z-index:10;
+    }
+
+    header h1{
+      color:#38bdf8;
+      font-size:20px;
+    }
+
+    nav a{
+      color:white;
+      margin-left:15px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#38bdf8;
+    }
+
+    .hero{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero img{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  border:3px solid #38bdf8;
+  margin-bottom:15px;
+  object-fit:cover;
+  transform: perspective(1000px) scale(1);
+  animation: cinematicZoom 4s ease-out forwards, float 4s ease-in-out infinite;
+  transition:0.5s;
+  box-shadow:0 0 25px rgba(56,189,248,0.3);
+}
+
+.hero img:hover{
+  transform: perspective(1000px) scale(1.1) rotateY(10deg);
+  box-shadow:0 0 40px rgba(56,189,248,0.6);
+}
+
+@keyframes cinematicZoom{
+  0%{
+    transform: perspective(1000px) scale(0.6);
+    opacity:0;
+  }
+  100%{
+    transform: perspective(1000px) scale(1);
+    opacity:1;
+  }
+}
+
+    .hero img:hover{
+      transform: perspective(800px) rotateY(20deg);
+    }
+
+    .hero h2{
+      font-size:45px;
+      color:#38bdf8;
+    }
+
+    .hero p{
+      color:#cbd5e1;
+      margin-top:10px;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:10px 18px;
+      background:#38bdf8;
+      color:black;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+    }
+
+    section{
+      padding:80px 60px;
+    }
+
+    .title{
+      font-size:30px;
+      color:#38bdf8;
+      margin-bottom:20px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.05);
+      padding:20px;
+      border-radius:12px;
+      margin-bottom:20px;
+      border:1px solid rgba(255,255,255,0.08);
+      transition:0.3s;
+    }
+    .bar{
+  width:100%;
+  height:10px;
+  background:#1f2937;
+  border-radius:20px;
+  margin:6px 0 15px;
+  overflow:hidden;
+}
+
+    .bar{
+  width:100%;
+  height:10px;
+  background:#1f2937;
+  border-radius:20px;
+  margin:6px 0 15px;
+  overflow:hidden;
+}
+
+    .bar div{
+      height:100%;
+      background:#38bdf8;
+      border-radius:20px;
+}
+}
+
+    .card:hover{
+      transform: rotateX(10deg) rotateY(-10deg) translateY(-10px);
+    }
+
+    .skills span{
+      display:inline-block;
+      background:#38bdf8;
+      color:black;
+      padding:6px 12px;
+      margin:5px;
+      border-radius:20px;
+      font-weight:bold;
+      font-size:13px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      color:#94a3b8;
+    }
+
+    @media(max-width:768px){
+      header{flex-direction:column;gap:10px;}
+      .hero h2{font-size:30px;}
+    }
+  </style>
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<header>
+  <h1>Abhishek Pal</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <img src="profile.jpeg" alt="profile" />
+  <h2>Hi, I'm Abhishek 👋</h2>
+  <p>AI/ML Student | Entrepreneur | Developer</p>
+  <a class="btn" href="resume.pdf" download>Download Resume</a>
+</div>
+  
+</div>
+
+<section id="about">
+  <h2 class="title">About</h2>
+  <div class="card">
+  I am Abhishek Pal, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at AKTU University.
+
+  <br><br>
+
+  I am a passionate developer and entrepreneur. I am a Co-founder of <b>Audson Kanpur</b>, a print-on-demand startup where I manage operations, design coordination, and order handling with my team.
+
+  <br><br>
+
+  I enjoy building real-world projects in web development and AI/ML and continuously improve my skills through certifications and hands-on experience.
+
+  <br><br>
+
+  My goal is to become a strong AI/ML engineer and build impactful tech products.
+</div>
+</section>
+
+<section id="skills">
+  <h2 class="title">Skills</h2>
+  <div class="card skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Python</span>
+    <span>AI/ML</span>
+    <span>GitHub</span>
+
+    <p>HTML</p>
+    <div class="bar"><div style="width:90%"></div></div>
+
+    <p>CSS</p>
+    <div class="bar"><div style="width:85%"></div></div>
+
+    <p>JavaScript</p>
+    <div class="bar"><div style="width:75%"></div></div>
+
+    <p>Python</p>
+    <div class="bar"><div style="width:70%"></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="title">Projects</h2>
+  <div class="card">🚀 Portfolio Website with 3D UI Effects</div>
+  <div class="card">🛒 Audson Kanpur Print-on-Demand Business</div>
+</section>
+<section id="certifications">
+  <h2 class="title">Certifications & Achievements</h2>
+
+  <div class="card">IBM Data Visualization in Python</div>
+  <div class="card">TCS iON Young Professional</div>
+  <div class="card">Cognitive Class AI/ML Certification</div>
+  <div class="card">HP LIFE AI for Beginners</div>
+  <div class="card">Top 21% AKTU Python & Data Structures Assessment</div>
+</section>
+
+<section id="contact">
+  <h2 class="title">Contact</h2>
+
+  <div class="card">
+    
+    <p><b>📧 Email:</b></p>
+    <a href="mailto:abhishek@example.com" style="color:#38bdf8;">
+      Send Email
+    </a>
+
+    <br><br>
+
+    <p><b>🐙 GitHub:</b></p>
+    <a href="https://github.com/abhiiiii07" target="_blank" style="color:#38bdf8;">
+      Visit GitHub Profile
+    </a>
+
+    <br><br>
+
+    <p><b>💼 LinkedIn:</b></p>
+    <a href="https://linkedin.com/in/abhiiii07" target="_blank" style="color:#38bdf8;">
+      Visit LinkedIn Profile
+    </a>
+
+  </div>
+</section>
+
+<footer>© 2026 Abhishek Pal | Ultimate Portfolio 🚀</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+<script>
+// 3D PARTICLE BACKGROUND
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75,window.innerWidth/window.innerHeight,0.1,1000);
+const renderer = new THREE.WebGLRenderer({canvas:document.getElementById('bg')});
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+const geometry = new THREE.BufferGeometry();
+const particles = 5000;
+const positions = [];
+
+for(let i=0;i<particles;i++){
+  positions.push((Math.random()-0.5)*10);
+  positions.push((Math.random()-0.5)*10);
+  positions.push((Math.random()-0.5)*10);
+}
+
+geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions,3));
+
+const material = new THREE.PointsMaterial({color:0x38bdf8,size:0.02});
+const points = new THREE.Points(geometry,material);
+scene.add(points);
+
+camera.position.z = 5;
+
+function animate(){
+  requestAnimationFrame(animate);
+  points.rotation.x += 0.0005;
+  points.rotation.y += 0.001;
+  renderer.render(scene,camera);
+}
+animate();
+
+window.addEventListener('resize',()=>{
+  camera.aspect = window.innerWidth/window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth,window.innerHeight);
+});
+</script>
+
+</body>
+</html>
